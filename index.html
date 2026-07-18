@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="theme-selector" style="padding: 15px; text-align: center;">
+  <button onclick="changeTheme('color1')" style="background-color: #60241E; color: white; border: none; padding: 10px 18px; margin: 5px; cursor: pointer; border-radius: 8px; font-family: 'Outfit', sans-serif; font-weight: 600; transition: transform 0.2s;">Theme 1</button>
+  <button onclick="changeTheme('color2')" style="background-color: #BFDDF0; color: #2b3a42; border: none; padding: 10px 18px; margin: 5px; cursor: pointer; border-radius: 8px; font-family: 'Outfit', sans-serif; font-weight: 600; transition: transform 0.2s;">Theme 2</button>
+  <button onclick="changeTheme('color3')" style="background-color: #A1BC98; color: #3b4d36; border: none; padding: 10px 18px; margin: 5px; cursor: pointer; border-radius: 8px; font-family: 'Outfit', sans-serif; font-weight: 600; transition: transform 0.2s;">Theme 3</button>
+</div>
+    <div class="container">
+        <!-- Greeting Section -->
+        <header class="card greeting-card">
+            <div id="datetime">Thursday, Jan 1 1970 | 00:00:00</div>
+            <h1 id="greeting">HellOoOo!</h1>
+            <input type="text" id="username" placeholder="enter your name..." autocomplete="off">
+        </header>
+
+        <div class="grid">
+            <!-- Focus Timer Section -->
+            <section class="card">
+                <h2>⏱️ Focus Timer</h2>
+                <div class="timer-display" id="timer-display">25:00</div>
+                <div class="timer-settings">
+                    <input type="number" id="timer-input" value="25" min="1" max="60"> minute
+                </div>
+                <div class="btn-group">
+                    <button id="btn-start" class="btn btn-success">Start</button>
+                    <button id="btn-stop" class="btn btn-danger">Stop</button>
+                    <button id="btn-reset" class="btn btn-neutral">Reset</button>
+                </div>
+            </section>
+
+            <!-- To-Do List Section -->
+            <section class="card">
+                <h2>📝 To-Do List</h2>
+                <div class="todo-input-group">
+                    <input type="text" id="todo-input" placeholder="add new task...">
+                    <button id="btn-add-todo" class="btn btn-primary">add</button>
+                </div>
+                <div class="sort-group">
+                    <button id="btn-sort" class="btn btn-neutral btn-sm">sort A-Z</button>
+                </div>
+                <ul id="todo-list" class="list"></ul>
+            </section>
+
+            <!-- Quick Links Section -->
+            <section class="card">
+                <h2>🔗 Quick Links</h2>
+                <div class="links-input-group">
+                    <input type="text" id="link-name" placeholder="Website name (e.g. Google)">
+                    <input type="url" id="link-url" placeholder="URL (e.g. https://google.com)">
+                    <button id="btn-add-link" class="btn btn-primary">add</button>
+                </div>
+                <div id="links-container" class="links-grid"></div>
+            </section>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
+<!-- To-Do List Section -->
+   <section class="card" id="todo-section">
+    <div class="particle-container"></div>
+    <h2>To-Do List</h2>
+                    <input type="text" id="todo-input" placeholder="add new task...">
+                    <button id="btn-add-todo" class="btn btn-primary">add</button>
+                </div>
+                <div class="sort-group">
+                    <button id="btn-sort" class="btn btn-neutral btn-sm">sort A-Z</button>
+                </div>
+                <ul id="todo-list" class="list"></ul>
+            </section>
+
+            <!-- Quick Links Section -->
+            <section class="card">
+                <h2>🔗 Quick Links</h2>
+                <div class="links-input-group">
+                    <input type="text" id="link-name" placeholder="Website name (e.g. Google)">
+                    <input type="url" id="link-url" placeholder="URL (e.g.//google.com)">
+                    <button id="btn-add-link" class="btn btn-primary">add</button>
+                </div>
+                <div id="links-container" class="links-grid"></div>
+            </section>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
